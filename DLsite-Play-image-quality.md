@@ -15,7 +15,7 @@ This is the default viewer for most doujin manga/CG works, including doujin work
 
 ## Ebook viewer (`EbookSession.download_page()`)
 
-This is the default viewer for commercial works, webtoons, and doujin voice comics.
+This is the default viewer for most commercial works, webtoons, and all voice comics.
 
 - `PlayFile.type == "ebook_fixed"/"ebook_webtoon"/"voicecomic_v2"`
 - Images are WebP (with lossy compression)
