@@ -2,11 +2,13 @@ Manga/CG works downloaded via DLsite Play are always compressed, and will always
 If you have the option of using the original source (i.e. doujin works that don't require the dedicated viewer for `.dlst` or `.cpd`), you should use that instead of downloading images via DLsite Play.
 For works where you have to use DLsite Play, this page contains a quick summary of what will give the best possible quality with `dlsite-async`.
 
-## Legacy playfile images (`PlayAPI.download_playfile()`)
+## Legacy playfile images (and legacy PDF) (`PlayAPI.download_playfile()`)
 
 This is the default viewer for most doujin manga/CG works, including doujin works that are dedicated viewer/browser view only.
 
-- `PlayFile.type == "image"`
+- `PlayFile.type == "image"
+- `PlayFile.type == "pdf"`
+    - Legacy `pdf` type is handled like an extra directory level, with one image per page (DLsite Play does not serve an actual PDF file)
 - `optimized` images are (usually low quality) JPEGs with a fixed long edge size (up to 1280px).
     - Images are scaled down to fit within the maximum long edge size.
     - Images are scrambled using Mersenne Twister PRNG with a fixed seed to determine the tile order.
