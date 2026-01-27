@@ -6,7 +6,7 @@ For works where you have to use DLsite Play, this page contains a quick summary 
 
 This is the default viewer for most doujin manga/CG works, including doujin works that are dedicated viewer/browser view only.
 
-- `PlayFile.type == "image"
+- `PlayFile.type == "image"`
 - `PlayFile.type == "pdf"`
     - Legacy `pdf` type is handled like an extra directory level, with one image per page (DLsite Play does not serve an actual PDF file)
 - `optimized` images are (usually low quality) JPEGs with a fixed long edge size (up to 1280px).
