@@ -48,8 +48,8 @@ This is the default viewer for commercial novel works
 - `PlayFile.type == "epub_reflowable"
 - Images are any format which can be embedded in EPUB3 `.epub`
 - Both images and novel (xhtml) pages are obfuscated for non-free works, deobfuscation for both text and images is done automatically in `dlsite-async` when applicable
-    - Images are obfuscated by XOR-ing the first 100 bytes of the image data
-    - Text is obfuscated by substitution cipher for hiragana, katakana and a limited set of kanji characters (all other unicode characters are not obfuscated)
+    - Images are obfuscated by XOR-ing the first 100 bytes of the image data with key retrievable through the CSR API
+    - Text is obfuscated by substitution cipher for hiragana, katakana and a limited set of kanji characters (all other unicode characters are not obfuscated). Substitution key is based on Xorshift PRNG with a seed value retrievable from the CSR-R epub metadata
 
 ## Dedicated viewer side note
 
