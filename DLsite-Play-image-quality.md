@@ -32,14 +32,24 @@ This is the default viewer for most commercial works, webtoons, and all voice co
     2. JPEG with `dlite-async` default `quality=95` - larger file size than WebP but smaller than PNG, with some loss of quality relative to WebP (there's no point to using `quality=100` here, when starting from an already compressed WebP, you are better off just using PNG instead of JPEG with `quality=100`)
     3. JPEG with lower qualities
 
-## CSR epub viewer (`EpubSession.download_page()`)
+## CSR fixed-layout epub viewer (`EpubFixedSession.download_page()`)
 
 This was the default viewer for most commercial `books/` works prior to the v3 API update, but now appears to be deprecated in favor of the ebook viewer
 
-- `PlayFile.type == "epub"`
+- `PlayFile.type == "epub_fixed"` (legacy type `epub` is deprecated)
 - Images are JPEGs with a fixed long edge size
     - Images are scrambled with tile order returned in the CSR viewer API metadata
 - Use the `dlsite-async` defaults (JPEG with `quality="keep"` after descrambling).
+
+## CSR-R reflowable-layout epub viewer
+
+This is the default viewer for commercial novel works
+
+- `PlayFile.type == "epub_reflowable"
+- Images are any format which can be embedded in EPUB3 `.epub`
+- Both images and novel (xhtml) pages are obfuscated for non-free works, deobfuscation for both text and images is done automatically in `dlsite-async` when applicable
+    - Images are obfuscated by XOR-ing the first 100 bytes of the image data
+    - Text is obfuscated by substitution cipher for hiragana, katakana and a limited set of kanji characters (all other unicode characters are not obfuscated)
 
 ## Dedicated viewer side note
 
