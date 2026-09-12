@@ -45,7 +45,7 @@ This was the default viewer for most commercial `books/` works prior to the v3 A
 
 This is the default viewer for commercial novel works
 
-- `PlayFile.type == "epub_reflowable"
+- `PlayFile.type == "epub_reflowable"`
 - Images are any format which can be embedded in EPUB3 `.epub`
 - Both images and novel (xhtml) pages are obfuscated for non-free works, deobfuscation for both text and images is done automatically in `dlsite-async` when applicable
     - Images are obfuscated by XOR-ing the first 100 bytes of the image data with key retrievable through the CSR API
