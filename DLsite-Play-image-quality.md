@@ -60,7 +60,7 @@ The highest quality option for these dedicated viewer works is to get the origin
 
 - `.dlst` is a basic archive format where each image file is encrypted with AES-128 in CBC mode.
 - The AES key and IV are fixed per `.dlst` archive, where each image can be decrypted with the same key and IV. (This is done in order to let the dedicated viewer skip to whatever page the user wants to view without having to decrypt the entire archive file.)
-- If you have access to the key and IV for an archive, extracting the original JPEGs is [straightforward](https://github.com/bhrevol/dlsite-utils/blob/main/src/dlsite_utils/dlst.py)
+- If you have access to the key and IV for an archive, extracting the original JPEGs is [straightforward](https://github.com/bhrevol/dlsite-utils/blob/b38d96d6c78ba78ee30db1462f0d77d098c1669c/src/dlsite_utils/dlst.py)
 
 Note that most of the tools floating around that required old versions of the dedicated viewer do not work this way.
 For the most part, they all relied on either taking a screen capture of the viewer, or reading the uncompressed image which was being rendered in the viewer from memory.
